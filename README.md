@@ -1,0 +1,2 @@
+# Kora
+Herkes gider 
